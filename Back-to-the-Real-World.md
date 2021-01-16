@@ -1,17 +1,7 @@
+# Description of my project
+https://docs.google.com/presentation/d/1_yo6DsMX-Puuhy0XPwDW4bCIiAd7reH3UY1UI-W6JzI/edit#slide=id.gae2e627382_0_5
 
-# Background Research
-
-## mood board
-
-## Assets
-
-# The narrative of the virtual World
-
-# User Testing
-
-# Next Step
-
-# Intro
+# Addition Intro
 
 **New World** 
 Intro: In the New World, everyone will have their own “artificial contact”, which can satisfy all human needs. The world is built by the user’s imagination. In our story, User Alice was born at the end of 2400, although she is 100 years old today, she is just a baby to the “new world”. Her parents gave birth to and brought her into this world just before mankind moved to the "new world", and they are also the last batch of "new human" of mankind (Due to the exhaustion of the earth’s resources and the destruction of the earth’s environment by humans, Pandemic continued to spread around the world, resulting in a massive decrease in population. After 500 years, humans will live in an absolutely safe space. Here, it is the “new world”.) In this world, there will only be increasing age, there will be no new populations, no gender, people are no longer keen on the Material pursuit, “New World” can meet everything they need.
